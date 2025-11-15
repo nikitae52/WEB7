@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Taschenratte</title>
+  <link href="styles.css" rel="stylesheet" type="text/css">
+  <style>
+    .block1, .block7 {
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="block block1">
+      <div class="blockX">До бою, командире!</div>
+    </div>
+    <div class="main">
+      <div class="left-column">
+        <div class="block block2">
+          <img src="https://i.ibb.co/9krfFx5z/germany-small.png" alt="flag">
+        </div>
+        <div class="block block5">
+        <div id="tankInfo">
+          <p>Нові танки ХІ рівня:</p>
+          <ul>
+            <li><a href="index.html">Taschenratte</a></li>
+            <li><a href="index.html">FV 4025 Contiver</a></li>
+            <li><a href="index.html">Leopard 120 Verbessert</a></li>
+            <li><a href="index.html">CS-67 Szakal</a></li>
+            <li><a href="index.html">AT-FV230 Breaker</a></li>
+          </ul>
+        </div>
+        <div id="resultsContainer"></div>
+      </div>
+      </div>
+      <div class="center-column">
+        <div class="block block3">
+          <img src="https://i.ibb.co/20YPy1Bn/tash.png" alt="tank" usemap="#tankmap">
+          <map name="tankmap">
+            <area shape="rect" coords="263,4,938,767" alt="Tank" href="https://worldoftanks.eu/uk/news/general-news/update-2-0-tier-11-heavy-tanks/">
+          </map>
+        </div>
+        <div class="block block6">
+          <h1>Особлива навичка</h1>
+          <p>Допоміжне озброєння: натискання кнопки активації запускає допоміжне озброєння вашої машини, що починає вести вогонь по цілі. Ця додаткова вогнева міць має власний цикл перезаряджання — незалежний від основної гармати.</p>
+          
+          <button id="playButton" style="padding: 10px 20px; margin: 20px auto; display: block; font-size: 1.2rem; cursor: pointer;">Play</button>
+        </div>
+      </div>
+      <div class="block block4">
+        <h2>Переваги та недоліки:</h2>
+        <ol>
+          <li>Потужна допоміжна зброя</li>
+          <li>Товста броня</li>
+          <li>Низька швидкість</li>
+          <li>Мала місткість боєкомплекту</li>
+          <li>Довгий час перезарядки</li>
+        </ol>
+      </div>
+    </div>
+    <div class="block block7">
+      <div class="blockY">Грай на новому рівні!</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
